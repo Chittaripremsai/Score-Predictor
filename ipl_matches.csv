@@ -1,0 +1,10 @@
+match_id,overs,runs,wickets,venue,batting_team,bowling_team,total_runs
+1,5,45,1,Mumbai,CSK,MI,180
+1,10,78,2,Mumbai,CSK,MI,180
+1,15,120,3,Mumbai,CSK,MI,180
+2,5,50,1,Delhi,RCB,KKR,190
+2,10,82,3,Delhi,RCB,KKR,190
+2,15,130,4,Delhi,RCB,KKR,190
+3,5,42,0,Kolkata,MI,DC,170
+3,10,75,2,Kolkata,MI,DC,170
+3,15,110,3,Kolkata,MI,DC,170

@@ -1,0 +1,501 @@
+match_id,batting_team,bowling_team,venue,overs,runs,wickets,last_5_overs_runs,total_runs
+1001,Sunrisers Hyderabad,Delhi Capitals,Eden Gardens,13,128,2,18,179
+1002,Royal Challengers Bangalore,Chennai Super Kings,M. A. Chidambaram Stadium,19,29,8,40,78
+1003,Royal Challengers Bangalore,Punjab Kings,Wankhede,16,151,1,51,206
+1004,Delhi Capitals,Punjab Kings,Chinnaswamy,18,89,0,15,120
+1005,Mumbai Indians,Royal Challengers Bangalore,Wankhede,5,27,3,56,88
+1006,Punjab Kings,Delhi Capitals,Chinnaswamy,8,56,7,15,119
+1007,Rajasthan Royals,Chennai Super Kings,Eden Gardens,9,64,9,58,104
+1008,Sunrisers Hyderabad,Chennai Super Kings,Eden Gardens,13,64,10,61,144
+1009,Mumbai Indians,Delhi Capitals,Eden Gardens,6,35,1,46,74
+1010,Royal Challengers Bangalore,Sunrisers Hyderabad,Eden Gardens,20,43,2,42,89
+1011,Royal Challengers Bangalore,Kolkata Knight Riders,M. A. Chidambaram Stadium,10,46,8,48,103
+1012,Sunrisers Hyderabad,Chennai Super Kings,M. A. Chidambaram Stadium,19,67,5,53,131
+1013,Mumbai Indians,Delhi Capitals,Eden Gardens,6,41,6,46,87
+1014,Royal Challengers Bangalore,Kolkata Knight Riders,Wankhede,7,67,0,35,143
+1015,Mumbai Indians,Sunrisers Hyderabad,Wankhede,16,62,0,44,139
+1016,Rajasthan Royals,Delhi Capitals,Wankhede,5,48,4,36,127
+1017,Royal Challengers Bangalore,Delhi Capitals,M. A. Chidambaram Stadium,5,33,0,54,86
+1018,Kolkata Knight Riders,Mumbai Indians,Chinnaswamy,15,57,4,38,133
+1019,Kolkata Knight Riders,Sunrisers Hyderabad,Arun Jaitley Stadium,6,41,4,60,87
+1020,Punjab Kings,Royal Challengers Bangalore,M. A. Chidambaram Stadium,6,56,6,18,90
+1021,Mumbai Indians,Kolkata Knight Riders,Narendra Modi Stadium,20,106,6,10,178
+1022,Delhi Capitals,Mumbai Indians,Wankhede,12,22,9,31,82
+1023,Rajasthan Royals,Delhi Capitals,Arun Jaitley Stadium,5,24,1,18,76
+1024,Royal Challengers Bangalore,Delhi Capitals,Arun Jaitley Stadium,11,84,10,10,163
+1025,Rajasthan Royals,Delhi Capitals,M. A. Chidambaram Stadium,12,46,3,34,95
+1026,Sunrisers Hyderabad,Delhi Capitals,Chinnaswamy,20,86,0,25,158
+1027,Kolkata Knight Riders,Chennai Super Kings,M. A. Chidambaram Stadium,12,92,2,15,137
+1028,Royal Challengers Bangalore,Sunrisers Hyderabad,Wankhede,5,25,0,25,90
+1029,Punjab Kings,Sunrisers Hyderabad,M. A. Chidambaram Stadium,9,77,3,18,156
+1030,Kolkata Knight Riders,Royal Challengers Bangalore,Narendra Modi Stadium,14,30,9,33,75
+1031,Kolkata Knight Riders,Chennai Super Kings,Arun Jaitley Stadium,11,30,3,41,104
+1032,Rajasthan Royals,Royal Challengers Bangalore,M. A. Chidambaram Stadium,12,103,7,63,158
+1033,Kolkata Knight Riders,Royal Challengers Bangalore,Chinnaswamy,8,27,7,21,73
+1034,Sunrisers Hyderabad,Mumbai Indians,Arun Jaitley Stadium,15,61,1,28,112
+1035,Chennai Super Kings,Kolkata Knight Riders,Narendra Modi Stadium,17,144,0,55,207
+1036,Chennai Super Kings,Delhi Capitals,Chinnaswamy,20,131,7,59,161
+1037,Sunrisers Hyderabad,Delhi Capitals,Eden Gardens,15,39,7,26,74
+1038,Rajasthan Royals,Sunrisers Hyderabad,Arun Jaitley Stadium,10,76,6,69,146
+1039,Punjab Kings,Kolkata Knight Riders,M. A. Chidambaram Stadium,12,87,4,17,123
+1040,Rajasthan Royals,Punjab Kings,Eden Gardens,15,102,7,10,178
+1041,Punjab Kings,Delhi Capitals,Chinnaswamy,13,103,4,33,182
+1042,Rajasthan Royals,Sunrisers Hyderabad,Arun Jaitley Stadium,7,37,6,24,94
+1043,Mumbai Indians,Kolkata Knight Riders,Wankhede,18,118,2,67,149
+1044,Royal Challengers Bangalore,Delhi Capitals,Narendra Modi Stadium,6,58,6,68,126
+1045,Kolkata Knight Riders,Punjab Kings,Eden Gardens,5,20,4,53,95
+1046,Delhi Capitals,Punjab Kings,Arun Jaitley Stadium,6,57,2,20,114
+1047,Sunrisers Hyderabad,Royal Challengers Bangalore,M. A. Chidambaram Stadium,5,45,5,41,87
+1048,Chennai Super Kings,Sunrisers Hyderabad,Chinnaswamy,9,78,8,33,129
+1049,Royal Challengers Bangalore,Chennai Super Kings,Arun Jaitley Stadium,8,20,3,25,50
+1050,Royal Challengers Bangalore,Kolkata Knight Riders,Arun Jaitley Stadium,12,108,9,48,166
+1051,Chennai Super Kings,Rajasthan Royals,Eden Gardens,5,50,4,38,97
+1052,Mumbai Indians,Rajasthan Royals,Arun Jaitley Stadium,10,34,8,50,112
+1053,Kolkata Knight Riders,Sunrisers Hyderabad,Arun Jaitley Stadium,9,26,5,49,104
+1054,Punjab Kings,Delhi Capitals,Arun Jaitley Stadium,19,142,3,26,221
+1055,Kolkata Knight Riders,Royal Challengers Bangalore,Wankhede,13,32,1,12,82
+1056,Kolkata Knight Riders,Sunrisers Hyderabad,M. A. Chidambaram Stadium,10,79,3,34,126
+1057,Rajasthan Royals,Chennai Super Kings,Chinnaswamy,14,46,9,21,107
+1058,Sunrisers Hyderabad,Delhi Capitals,M. A. Chidambaram Stadium,10,23,10,31,97
+1059,Chennai Super Kings,Mumbai Indians,Chinnaswamy,19,52,2,40,124
+1060,Royal Challengers Bangalore,Sunrisers Hyderabad,Eden Gardens,14,105,7,43,140
+1061,Sunrisers Hyderabad,Royal Challengers Bangalore,Chinnaswamy,7,21,3,35,72
+1062,Punjab Kings,Delhi Capitals,Chinnaswamy,18,149,7,13,191
+1063,Delhi Capitals,Kolkata Knight Riders,M. A. Chidambaram Stadium,13,73,1,51,130
+1064,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,8,57,3,63,89
+1065,Royal Challengers Bangalore,Rajasthan Royals,Wankhede,13,108,8,20,140
+1066,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,18,142,8,61,175
+1067,Punjab Kings,Delhi Capitals,Eden Gardens,20,108,9,58,148
+1068,Kolkata Knight Riders,Punjab Kings,Chinnaswamy,8,49,2,24,120
+1069,Kolkata Knight Riders,Rajasthan Royals,Arun Jaitley Stadium,12,117,7,17,164
+1070,Royal Challengers Bangalore,Punjab Kings,Arun Jaitley Stadium,7,62,7,32,107
+1071,Rajasthan Royals,Sunrisers Hyderabad,Eden Gardens,6,46,2,27,94
+1072,Punjab Kings,Delhi Capitals,Wankhede,5,42,0,35,85
+1073,Chennai Super Kings,Mumbai Indians,Eden Gardens,13,79,3,39,133
+1074,Rajasthan Royals,Punjab Kings,Chinnaswamy,16,114,0,69,190
+1075,Chennai Super Kings,Sunrisers Hyderabad,M. A. Chidambaram Stadium,14,55,7,11,117
+1076,Chennai Super Kings,Royal Challengers Bangalore,Eden Gardens,15,145,0,64,183
+1077,Chennai Super Kings,Punjab Kings,M. A. Chidambaram Stadium,18,60,7,34,95
+1078,Rajasthan Royals,Royal Challengers Bangalore,Chinnaswamy,13,113,0,50,175
+1079,Sunrisers Hyderabad,Punjab Kings,Wankhede,15,128,8,42,199
+1080,Punjab Kings,Rajasthan Royals,Eden Gardens,18,59,4,65,95
+1081,Delhi Capitals,Chennai Super Kings,Eden Gardens,20,152,5,28,218
+1082,Royal Challengers Bangalore,Punjab Kings,M. A. Chidambaram Stadium,20,166,9,32,197
+1083,Delhi Capitals,Chennai Super Kings,Wankhede,13,122,1,57,153
+1084,Punjab Kings,Mumbai Indians,Chinnaswamy,17,149,4,58,184
+1085,Royal Challengers Bangalore,Chennai Super Kings,Chinnaswamy,12,78,9,34,141
+1086,Punjab Kings,Sunrisers Hyderabad,Narendra Modi Stadium,14,30,3,46,67
+1087,Mumbai Indians,Royal Challengers Bangalore,Chinnaswamy,19,163,0,52,212
+1088,Kolkata Knight Riders,Rajasthan Royals,M. A. Chidambaram Stadium,13,128,2,58,208
+1089,Sunrisers Hyderabad,Royal Challengers Bangalore,Narendra Modi Stadium,14,28,6,27,108
+1090,Royal Challengers Bangalore,Sunrisers Hyderabad,Wankhede,16,139,7,69,185
+1091,Mumbai Indians,Sunrisers Hyderabad,M. A. Chidambaram Stadium,18,52,0,51,87
+1092,Chennai Super Kings,Sunrisers Hyderabad,Eden Gardens,5,34,4,10,104
+1093,Chennai Super Kings,Sunrisers Hyderabad,M. A. Chidambaram Stadium,19,62,3,44,111
+1094,Mumbai Indians,Royal Challengers Bangalore,Narendra Modi Stadium,20,72,9,16,119
+1095,Delhi Capitals,Kolkata Knight Riders,Narendra Modi Stadium,14,61,4,52,135
+1096,Chennai Super Kings,Punjab Kings,Chinnaswamy,17,156,3,28,231
+1097,Chennai Super Kings,Sunrisers Hyderabad,Wankhede,14,51,3,11,131
+1098,Rajasthan Royals,Royal Challengers Bangalore,Chinnaswamy,11,100,4,18,156
+1099,Punjab Kings,Kolkata Knight Riders,Wankhede,5,25,1,57,98
+1100,Delhi Capitals,Chennai Super Kings,Eden Gardens,9,38,3,62,75
+1101,Punjab Kings,Delhi Capitals,Narendra Modi Stadium,7,38,1,24,96
+1102,Rajasthan Royals,Kolkata Knight Riders,Arun Jaitley Stadium,11,67,2,44,110
+1103,Mumbai Indians,Kolkata Knight Riders,Arun Jaitley Stadium,15,84,4,18,158
+1104,Chennai Super Kings,Kolkata Knight Riders,M. A. Chidambaram Stadium,9,86,2,67,118
+1105,Sunrisers Hyderabad,Delhi Capitals,Arun Jaitley Stadium,14,114,5,65,146
+1106,Delhi Capitals,Rajasthan Royals,Wankhede,15,72,8,49,125
+1107,Sunrisers Hyderabad,Chennai Super Kings,M. A. Chidambaram Stadium,7,25,6,41,61
+1108,Chennai Super Kings,Rajasthan Royals,M. A. Chidambaram Stadium,14,105,3,17,142
+1109,Delhi Capitals,Mumbai Indians,Narendra Modi Stadium,6,57,4,17,125
+1110,Mumbai Indians,Punjab Kings,Arun Jaitley Stadium,13,58,0,42,102
+1111,Rajasthan Royals,Royal Challengers Bangalore,Wankhede,12,43,2,14,106
+1112,Kolkata Knight Riders,Mumbai Indians,M. A. Chidambaram Stadium,15,65,9,44,104
+1113,Mumbai Indians,Kolkata Knight Riders,Chinnaswamy,5,45,4,13,121
+1114,Delhi Capitals,Mumbai Indians,Eden Gardens,13,20,3,42,58
+1115,Delhi Capitals,Sunrisers Hyderabad,Wankhede,8,25,8,70,58
+1116,Kolkata Knight Riders,Punjab Kings,Wankhede,15,49,9,12,99
+1117,Mumbai Indians,Chennai Super Kings,Wankhede,10,69,10,47,106
+1118,Punjab Kings,Royal Challengers Bangalore,M. A. Chidambaram Stadium,18,110,8,34,186
+1119,Delhi Capitals,Rajasthan Royals,Narendra Modi Stadium,8,61,8,22,139
+1120,Kolkata Knight Riders,Punjab Kings,Narendra Modi Stadium,16,155,7,35,221
+1121,Punjab Kings,Kolkata Knight Riders,Narendra Modi Stadium,13,63,3,45,118
+1122,Punjab Kings,Rajasthan Royals,M. A. Chidambaram Stadium,20,136,4,19,182
+1123,Kolkata Knight Riders,Delhi Capitals,Narendra Modi Stadium,20,78,9,51,148
+1124,Sunrisers Hyderabad,Rajasthan Royals,Chinnaswamy,19,180,4,52,242
+1125,Mumbai Indians,Punjab Kings,Wankhede,7,31,3,18,86
+1126,Chennai Super Kings,Royal Challengers Bangalore,Arun Jaitley Stadium,7,64,3,38,117
+1127,Delhi Capitals,Sunrisers Hyderabad,Arun Jaitley Stadium,6,50,0,23,84
+1128,Kolkata Knight Riders,Chennai Super Kings,Wankhede,16,146,6,44,182
+1129,Punjab Kings,Chennai Super Kings,Eden Gardens,5,35,1,12,80
+1130,Delhi Capitals,Punjab Kings,Eden Gardens,18,171,6,70,249
+1131,Delhi Capitals,Sunrisers Hyderabad,M. A. Chidambaram Stadium,17,121,7,66,165
+1132,Rajasthan Royals,Royal Challengers Bangalore,Arun Jaitley Stadium,5,42,3,38,75
+1133,Rajasthan Royals,Mumbai Indians,Narendra Modi Stadium,14,43,2,20,108
+1134,Kolkata Knight Riders,Delhi Capitals,Eden Gardens,14,96,9,62,158
+1135,Mumbai Indians,Rajasthan Royals,Eden Gardens,6,52,4,52,93
+1136,Kolkata Knight Riders,Delhi Capitals,Chinnaswamy,13,103,7,15,167
+1137,Delhi Capitals,Royal Challengers Bangalore,M. A. Chidambaram Stadium,8,65,5,52,138
+1138,Royal Challengers Bangalore,Chennai Super Kings,Arun Jaitley Stadium,14,109,8,17,163
+1139,Delhi Capitals,Sunrisers Hyderabad,Wankhede,15,113,6,15,181
+1140,Punjab Kings,Kolkata Knight Riders,Chinnaswamy,15,95,4,14,160
+1141,Delhi Capitals,Sunrisers Hyderabad,Wankhede,6,39,1,56,86
+1142,Delhi Capitals,Chennai Super Kings,Chinnaswamy,9,45,5,17,116
+1143,Sunrisers Hyderabad,Royal Challengers Bangalore,M. A. Chidambaram Stadium,14,63,8,34,93
+1144,Chennai Super Kings,Kolkata Knight Riders,Narendra Modi Stadium,13,66,6,36,138
+1145,Punjab Kings,Rajasthan Royals,Arun Jaitley Stadium,10,55,10,38,115
+1146,Chennai Super Kings,Delhi Capitals,Chinnaswamy,12,116,7,39,182
+1147,Delhi Capitals,Kolkata Knight Riders,M. A. Chidambaram Stadium,8,47,8,37,122
+1148,Mumbai Indians,Punjab Kings,Wankhede,11,94,7,61,165
+1149,Chennai Super Kings,Sunrisers Hyderabad,Arun Jaitley Stadium,8,40,1,21,111
+1150,Delhi Capitals,Chennai Super Kings,M. A. Chidambaram Stadium,18,86,9,17,160
+1151,Punjab Kings,Rajasthan Royals,Wankhede,10,100,3,29,160
+1152,Punjab Kings,Sunrisers Hyderabad,Chinnaswamy,9,84,0,34,132
+1153,Sunrisers Hyderabad,Chennai Super Kings,M. A. Chidambaram Stadium,8,78,4,54,120
+1154,Kolkata Knight Riders,Chennai Super Kings,Wankhede,16,145,5,12,181
+1155,Punjab Kings,Rajasthan Royals,Wankhede,19,34,9,10,65
+1156,Kolkata Knight Riders,Sunrisers Hyderabad,Wankhede,18,30,6,12,76
+1157,Delhi Capitals,Royal Challengers Bangalore,Wankhede,14,41,9,24,85
+1158,Punjab Kings,Rajasthan Royals,Wankhede,8,48,5,29,127
+1159,Rajasthan Royals,Chennai Super Kings,M. A. Chidambaram Stadium,11,24,5,56,85
+1160,Sunrisers Hyderabad,Punjab Kings,Narendra Modi Stadium,5,32,3,58,74
+1161,Mumbai Indians,Delhi Capitals,Eden Gardens,19,156,3,42,197
+1162,Delhi Capitals,Chennai Super Kings,Eden Gardens,5,35,4,33,75
+1163,Mumbai Indians,Punjab Kings,Wankhede,12,120,8,23,197
+1164,Royal Challengers Bangalore,Rajasthan Royals,Arun Jaitley Stadium,9,56,9,40,91
+1165,Rajasthan Royals,Punjab Kings,Chinnaswamy,19,41,9,32,95
+1166,Punjab Kings,Sunrisers Hyderabad,Narendra Modi Stadium,20,118,9,33,152
+1167,Sunrisers Hyderabad,Chennai Super Kings,M. A. Chidambaram Stadium,17,101,1,12,170
+1168,Rajasthan Royals,Punjab Kings,Chinnaswamy,12,69,7,46,126
+1169,Mumbai Indians,Kolkata Knight Riders,Narendra Modi Stadium,6,58,1,39,91
+1170,Royal Challengers Bangalore,Delhi Capitals,Chinnaswamy,18,134,7,57,204
+1171,Mumbai Indians,Sunrisers Hyderabad,Arun Jaitley Stadium,7,66,2,54,131
+1172,Sunrisers Hyderabad,Rajasthan Royals,Narendra Modi Stadium,13,29,0,39,96
+1173,Delhi Capitals,Mumbai Indians,Arun Jaitley Stadium,15,120,6,58,184
+1174,Sunrisers Hyderabad,Mumbai Indians,Chinnaswamy,13,33,4,47,104
+1175,Royal Challengers Bangalore,Rajasthan Royals,Narendra Modi Stadium,5,26,3,33,106
+1176,Punjab Kings,Kolkata Knight Riders,M. A. Chidambaram Stadium,6,42,6,45,87
+1177,Kolkata Knight Riders,Punjab Kings,Arun Jaitley Stadium,10,79,9,46,156
+1178,Mumbai Indians,Royal Challengers Bangalore,Narendra Modi Stadium,19,92,9,57,137
+1179,Delhi Capitals,Punjab Kings,Wankhede,18,81,8,59,128
+1180,Sunrisers Hyderabad,Rajasthan Royals,Chinnaswamy,13,42,4,39,116
+1181,Sunrisers Hyderabad,Delhi Capitals,Chinnaswamy,15,123,1,43,169
+1182,Kolkata Knight Riders,Royal Challengers Bangalore,Arun Jaitley Stadium,6,57,5,21,126
+1183,Mumbai Indians,Punjab Kings,Eden Gardens,16,50,8,61,90
+1184,Mumbai Indians,Chennai Super Kings,Narendra Modi Stadium,16,109,0,44,155
+1185,Punjab Kings,Kolkata Knight Riders,M. A. Chidambaram Stadium,5,33,1,70,77
+1186,Delhi Capitals,Chennai Super Kings,Narendra Modi Stadium,19,150,5,65,193
+1187,Rajasthan Royals,Sunrisers Hyderabad,Arun Jaitley Stadium,8,41,8,33,92
+1188,Sunrisers Hyderabad,Punjab Kings,Chinnaswamy,15,74,3,15,129
+1189,Chennai Super Kings,Rajasthan Royals,Wankhede,9,44,5,32,75
+1190,Royal Challengers Bangalore,Mumbai Indians,Narendra Modi Stadium,12,96,10,37,149
+1191,Kolkata Knight Riders,Delhi Capitals,Chinnaswamy,7,55,1,41,90
+1192,Royal Challengers Bangalore,Rajasthan Royals,Chinnaswamy,5,42,5,19,111
+1193,Royal Challengers Bangalore,Chennai Super Kings,Arun Jaitley Stadium,12,27,9,19,73
+1194,Chennai Super Kings,Punjab Kings,Arun Jaitley Stadium,15,110,7,26,159
+1195,Kolkata Knight Riders,Punjab Kings,M. A. Chidambaram Stadium,17,89,9,58,157
+1196,Kolkata Knight Riders,Delhi Capitals,M. A. Chidambaram Stadium,12,26,0,21,67
+1197,Sunrisers Hyderabad,Chennai Super Kings,M. A. Chidambaram Stadium,8,51,4,34,93
+1198,Kolkata Knight Riders,Chennai Super Kings,Chinnaswamy,5,29,4,42,66
+1199,Royal Challengers Bangalore,Punjab Kings,Eden Gardens,17,150,6,36,192
+1200,Kolkata Knight Riders,Delhi Capitals,Arun Jaitley Stadium,9,86,5,16,128
+1201,Chennai Super Kings,Rajasthan Royals,Eden Gardens,11,61,2,47,97
+1202,Chennai Super Kings,Punjab Kings,Arun Jaitley Stadium,8,22,4,52,67
+1203,Mumbai Indians,Rajasthan Royals,Arun Jaitley Stadium,17,137,5,42,175
+1204,Sunrisers Hyderabad,Royal Challengers Bangalore,Narendra Modi Stadium,15,104,3,49,135
+1205,Chennai Super Kings,Punjab Kings,Chinnaswamy,5,38,2,69,108
+1206,Chennai Super Kings,Royal Challengers Bangalore,Eden Gardens,7,49,7,33,129
+1207,Delhi Capitals,Kolkata Knight Riders,Narendra Modi Stadium,11,40,1,11,97
+1208,Royal Challengers Bangalore,Sunrisers Hyderabad,Eden Gardens,6,23,0,60,77
+1209,Rajasthan Royals,Royal Challengers Bangalore,Eden Gardens,14,109,0,54,171
+1210,Rajasthan Royals,Mumbai Indians,Narendra Modi Stadium,20,105,10,25,164
+1211,Delhi Capitals,Sunrisers Hyderabad,Narendra Modi Stadium,7,44,1,31,121
+1212,Mumbai Indians,Delhi Capitals,Eden Gardens,16,159,1,44,190
+1213,Mumbai Indians,Delhi Capitals,Narendra Modi Stadium,11,66,10,19,100
+1214,Punjab Kings,Kolkata Knight Riders,Eden Gardens,11,37,3,61,77
+1215,Punjab Kings,Mumbai Indians,Arun Jaitley Stadium,6,38,6,63,89
+1216,Punjab Kings,Rajasthan Royals,Wankhede,8,33,3,47,99
+1217,Mumbai Indians,Punjab Kings,M. A. Chidambaram Stadium,18,154,1,49,222
+1218,Sunrisers Hyderabad,Punjab Kings,Narendra Modi Stadium,16,35,1,36,105
+1219,Rajasthan Royals,Kolkata Knight Riders,Chinnaswamy,13,113,4,65,174
+1220,Sunrisers Hyderabad,Royal Challengers Bangalore,Narendra Modi Stadium,18,92,5,24,150
+1221,Rajasthan Royals,Punjab Kings,Wankhede,12,68,7,50,122
+1222,Kolkata Knight Riders,Chennai Super Kings,Eden Gardens,14,79,0,52,124
+1223,Royal Challengers Bangalore,Punjab Kings,M. A. Chidambaram Stadium,7,65,2,59,124
+1224,Rajasthan Royals,Punjab Kings,Chinnaswamy,20,99,0,61,134
+1225,Royal Challengers Bangalore,Kolkata Knight Riders,Narendra Modi Stadium,16,103,9,12,180
+1226,Punjab Kings,Rajasthan Royals,Arun Jaitley Stadium,6,46,6,10,76
+1227,Delhi Capitals,Sunrisers Hyderabad,Narendra Modi Stadium,18,75,7,32,139
+1228,Royal Challengers Bangalore,Rajasthan Royals,Arun Jaitley Stadium,6,27,4,14,75
+1229,Mumbai Indians,Kolkata Knight Riders,Arun Jaitley Stadium,17,133,6,43,164
+1230,Sunrisers Hyderabad,Rajasthan Royals,Arun Jaitley Stadium,7,47,3,33,91
+1231,Royal Challengers Bangalore,Rajasthan Royals,Arun Jaitley Stadium,9,80,2,70,117
+1232,Sunrisers Hyderabad,Royal Challengers Bangalore,Chinnaswamy,12,72,8,26,129
+1233,Royal Challengers Bangalore,Sunrisers Hyderabad,Chinnaswamy,9,55,2,59,129
+1234,Sunrisers Hyderabad,Royal Challengers Bangalore,M. A. Chidambaram Stadium,17,100,6,57,131
+1235,Mumbai Indians,Sunrisers Hyderabad,Eden Gardens,19,92,1,67,147
+1236,Punjab Kings,Sunrisers Hyderabad,Narendra Modi Stadium,16,140,1,41,210
+1237,Mumbai Indians,Delhi Capitals,Eden Gardens,14,130,3,69,204
+1238,Mumbai Indians,Kolkata Knight Riders,Wankhede,15,96,5,63,153
+1239,Royal Challengers Bangalore,Delhi Capitals,Chinnaswamy,5,32,1,47,70
+1240,Punjab Kings,Sunrisers Hyderabad,Eden Gardens,16,126,7,46,202
+1241,Delhi Capitals,Mumbai Indians,Narendra Modi Stadium,20,184,7,30,256
+1242,Rajasthan Royals,Kolkata Knight Riders,Chinnaswamy,5,24,3,25,95
+1243,Chennai Super Kings,Sunrisers Hyderabad,Narendra Modi Stadium,9,50,3,47,121
+1244,Kolkata Knight Riders,Chennai Super Kings,Narendra Modi Stadium,9,21,0,53,81
+1245,Delhi Capitals,Punjab Kings,Arun Jaitley Stadium,19,41,5,45,117
+1246,Rajasthan Royals,Mumbai Indians,Narendra Modi Stadium,14,133,5,20,169
+1247,Chennai Super Kings,Mumbai Indians,Arun Jaitley Stadium,10,47,2,63,126
+1248,Sunrisers Hyderabad,Royal Challengers Bangalore,Chinnaswamy,17,134,1,43,197
+1249,Delhi Capitals,Kolkata Knight Riders,M. A. Chidambaram Stadium,15,132,7,28,174
+1250,Delhi Capitals,Rajasthan Royals,M. A. Chidambaram Stadium,10,95,9,64,136
+1251,Royal Challengers Bangalore,Sunrisers Hyderabad,Chinnaswamy,13,109,5,17,183
+1252,Kolkata Knight Riders,Royal Challengers Bangalore,Wankhede,11,53,2,42,124
+1253,Punjab Kings,Royal Challengers Bangalore,Narendra Modi Stadium,8,45,6,48,120
+1254,Delhi Capitals,Royal Challengers Bangalore,Wankhede,16,33,8,58,78
+1255,Kolkata Knight Riders,Sunrisers Hyderabad,Chinnaswamy,8,41,0,23,89
+1256,Chennai Super Kings,Mumbai Indians,Narendra Modi Stadium,14,32,2,10,85
+1257,Rajasthan Royals,Punjab Kings,M. A. Chidambaram Stadium,8,44,4,12,117
+1258,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,12,89,3,55,158
+1259,Kolkata Knight Riders,Punjab Kings,Wankhede,9,69,2,41,104
+1260,Royal Challengers Bangalore,Delhi Capitals,Narendra Modi Stadium,15,135,8,53,205
+1261,Royal Challengers Bangalore,Delhi Capitals,Wankhede,10,20,4,40,97
+1262,Kolkata Knight Riders,Chennai Super Kings,M. A. Chidambaram Stadium,19,126,1,20,179
+1263,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,10,28,10,43,71
+1264,Sunrisers Hyderabad,Delhi Capitals,Chinnaswamy,17,73,5,32,141
+1265,Rajasthan Royals,Delhi Capitals,Chinnaswamy,12,90,3,63,162
+1266,Royal Challengers Bangalore,Punjab Kings,Eden Gardens,15,123,6,64,188
+1267,Delhi Capitals,Kolkata Knight Riders,Arun Jaitley Stadium,9,35,1,66,109
+1268,Sunrisers Hyderabad,Royal Challengers Bangalore,Eden Gardens,6,29,6,32,76
+1269,Punjab Kings,Chennai Super Kings,Chinnaswamy,6,53,6,31,83
+1270,Rajasthan Royals,Kolkata Knight Riders,Narendra Modi Stadium,7,34,2,13,86
+1271,Mumbai Indians,Chennai Super Kings,Arun Jaitley Stadium,14,29,7,28,90
+1272,Kolkata Knight Riders,Delhi Capitals,Wankhede,11,109,2,19,160
+1273,Royal Challengers Bangalore,Rajasthan Royals,M. A. Chidambaram Stadium,13,90,2,12,147
+1274,Delhi Capitals,Kolkata Knight Riders,Chinnaswamy,5,20,5,26,60
+1275,Rajasthan Royals,Mumbai Indians,Wankhede,6,57,4,52,128
+1276,Delhi Capitals,Chennai Super Kings,M. A. Chidambaram Stadium,6,26,5,66,82
+1277,Punjab Kings,Delhi Capitals,Narendra Modi Stadium,10,52,4,17,88
+1278,Kolkata Knight Riders,Mumbai Indians,Wankhede,8,48,8,14,124
+1279,Kolkata Knight Riders,Punjab Kings,Chinnaswamy,6,47,0,70,105
+1280,Chennai Super Kings,Rajasthan Royals,Chinnaswamy,6,28,6,63,62
+1281,Mumbai Indians,Rajasthan Royals,Narendra Modi Stadium,6,21,5,49,72
+1282,Mumbai Indians,Kolkata Knight Riders,Eden Gardens,14,106,9,47,176
+1283,Kolkata Knight Riders,Delhi Capitals,Narendra Modi Stadium,18,133,8,49,164
+1284,Punjab Kings,Royal Challengers Bangalore,M. A. Chidambaram Stadium,19,47,9,20,98
+1285,Punjab Kings,Kolkata Knight Riders,Narendra Modi Stadium,10,49,8,48,113
+1286,Punjab Kings,Chennai Super Kings,Wankhede,20,87,2,16,163
+1287,Royal Challengers Bangalore,Rajasthan Royals,M. A. Chidambaram Stadium,13,51,7,21,100
+1288,Sunrisers Hyderabad,Kolkata Knight Riders,Narendra Modi Stadium,7,20,1,35,54
+1289,Royal Challengers Bangalore,Delhi Capitals,M. A. Chidambaram Stadium,10,83,5,33,121
+1290,Punjab Kings,Kolkata Knight Riders,Narendra Modi Stadium,18,58,10,55,117
+1291,Punjab Kings,Kolkata Knight Riders,Wankhede,17,123,8,61,159
+1292,Royal Challengers Bangalore,Chennai Super Kings,Chinnaswamy,18,138,9,56,182
+1293,Punjab Kings,Kolkata Knight Riders,Wankhede,12,58,9,36,129
+1294,Punjab Kings,Mumbai Indians,Narendra Modi Stadium,14,135,7,12,204
+1295,Punjab Kings,Chennai Super Kings,M. A. Chidambaram Stadium,8,70,4,58,100
+1296,Mumbai Indians,Chennai Super Kings,Wankhede,12,70,6,19,138
+1297,Kolkata Knight Riders,Punjab Kings,Chinnaswamy,17,146,5,36,214
+1298,Rajasthan Royals,Mumbai Indians,Wankhede,12,74,10,65,138
+1299,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,6,48,0,40,79
+1300,Mumbai Indians,Kolkata Knight Riders,M. A. Chidambaram Stadium,16,109,2,47,161
+1301,Delhi Capitals,Kolkata Knight Riders,Eden Gardens,9,32,3,43,76
+1302,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,20,43,6,43,111
+1303,Chennai Super Kings,Rajasthan Royals,Chinnaswamy,9,45,4,11,93
+1304,Rajasthan Royals,Chennai Super Kings,Wankhede,20,117,2,17,192
+1305,Chennai Super Kings,Royal Challengers Bangalore,Eden Gardens,7,41,0,42,89
+1306,Kolkata Knight Riders,Mumbai Indians,M. A. Chidambaram Stadium,13,128,2,29,173
+1307,Punjab Kings,Rajasthan Royals,Eden Gardens,9,48,8,50,91
+1308,Punjab Kings,Rajasthan Royals,Wankhede,16,142,2,69,203
+1309,Rajasthan Royals,Sunrisers Hyderabad,Chinnaswamy,9,38,1,24,100
+1310,Chennai Super Kings,Kolkata Knight Riders,Eden Gardens,8,49,1,31,99
+1311,Kolkata Knight Riders,Chennai Super Kings,M. A. Chidambaram Stadium,8,26,8,55,81
+1312,Kolkata Knight Riders,Chennai Super Kings,Wankhede,14,125,6,38,201
+1313,Kolkata Knight Riders,Sunrisers Hyderabad,Wankhede,11,100,10,58,148
+1314,Rajasthan Royals,Punjab Kings,Wankhede,19,46,7,21,92
+1315,Rajasthan Royals,Chennai Super Kings,Wankhede,8,25,1,58,101
+1316,Rajasthan Royals,Delhi Capitals,Eden Gardens,8,62,7,35,141
+1317,Chennai Super Kings,Rajasthan Royals,Arun Jaitley Stadium,17,49,1,19,95
+1318,Royal Challengers Bangalore,Mumbai Indians,Eden Gardens,7,67,4,11,142
+1319,Punjab Kings,Kolkata Knight Riders,Chinnaswamy,9,32,0,35,82
+1320,Sunrisers Hyderabad,Rajasthan Royals,Eden Gardens,6,26,5,67,77
+1321,Delhi Capitals,Sunrisers Hyderabad,Wankhede,14,80,2,63,137
+1322,Sunrisers Hyderabad,Rajasthan Royals,Chinnaswamy,17,37,9,69,104
+1323,Sunrisers Hyderabad,Royal Challengers Bangalore,Chinnaswamy,9,32,8,12,75
+1324,Delhi Capitals,Rajasthan Royals,Narendra Modi Stadium,15,53,2,60,97
+1325,Punjab Kings,Delhi Capitals,Wankhede,8,74,8,38,148
+1326,Royal Challengers Bangalore,Delhi Capitals,Narendra Modi Stadium,15,108,3,23,164
+1327,Sunrisers Hyderabad,Royal Challengers Bangalore,Arun Jaitley Stadium,19,170,6,35,228
+1328,Sunrisers Hyderabad,Mumbai Indians,Eden Gardens,17,101,6,55,175
+1329,Chennai Super Kings,Mumbai Indians,Arun Jaitley Stadium,17,168,1,19,210
+1330,Rajasthan Royals,Mumbai Indians,Arun Jaitley Stadium,11,76,4,16,118
+1331,Kolkata Knight Riders,Mumbai Indians,Wankhede,11,80,3,13,139
+1332,Sunrisers Hyderabad,Mumbai Indians,Chinnaswamy,17,62,5,40,100
+1333,Sunrisers Hyderabad,Rajasthan Royals,Wankhede,8,54,6,36,91
+1334,Kolkata Knight Riders,Royal Challengers Bangalore,Wankhede,10,21,9,14,60
+1335,Chennai Super Kings,Sunrisers Hyderabad,M. A. Chidambaram Stadium,8,35,0,29,72
+1336,Punjab Kings,Rajasthan Royals,M. A. Chidambaram Stadium,11,57,2,25,90
+1337,Mumbai Indians,Punjab Kings,Chinnaswamy,5,33,1,25,68
+1338,Delhi Capitals,Royal Challengers Bangalore,Eden Gardens,6,32,3,13,102
+1339,Mumbai Indians,Chennai Super Kings,Wankhede,6,31,3,22,99
+1340,Rajasthan Royals,Punjab Kings,Chinnaswamy,7,49,0,25,91
+1341,Chennai Super Kings,Kolkata Knight Riders,Arun Jaitley Stadium,10,57,0,17,120
+1342,Sunrisers Hyderabad,Rajasthan Royals,M. A. Chidambaram Stadium,17,152,9,17,193
+1343,Rajasthan Royals,Sunrisers Hyderabad,Narendra Modi Stadium,9,27,7,18,107
+1344,Sunrisers Hyderabad,Rajasthan Royals,Chinnaswamy,14,96,2,21,134
+1345,Sunrisers Hyderabad,Delhi Capitals,Arun Jaitley Stadium,16,132,6,31,168
+1346,Royal Challengers Bangalore,Chennai Super Kings,Wankhede,15,135,2,38,198
+1347,Sunrisers Hyderabad,Rajasthan Royals,Arun Jaitley Stadium,6,23,4,35,74
+1348,Kolkata Knight Riders,Sunrisers Hyderabad,Chinnaswamy,9,57,1,44,119
+1349,Sunrisers Hyderabad,Delhi Capitals,Chinnaswamy,6,45,5,43,76
+1350,Chennai Super Kings,Mumbai Indians,Eden Gardens,16,113,9,55,191
+1351,Sunrisers Hyderabad,Punjab Kings,Arun Jaitley Stadium,9,81,7,47,117
+1352,Delhi Capitals,Royal Challengers Bangalore,Chinnaswamy,15,132,8,26,211
+1353,Kolkata Knight Riders,Chennai Super Kings,Wankhede,18,150,2,32,192
+1354,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,5,28,4,17,93
+1355,Rajasthan Royals,Delhi Capitals,Chinnaswamy,17,170,6,45,244
+1356,Mumbai Indians,Punjab Kings,Wankhede,5,50,5,10,87
+1357,Delhi Capitals,Rajasthan Royals,Narendra Modi Stadium,10,38,4,13,102
+1358,Chennai Super Kings,Rajasthan Royals,Eden Gardens,12,42,4,16,92
+1359,Chennai Super Kings,Delhi Capitals,Chinnaswamy,15,98,6,40,172
+1360,Sunrisers Hyderabad,Chennai Super Kings,Chinnaswamy,15,121,1,17,195
+1361,Kolkata Knight Riders,Rajasthan Royals,Wankhede,6,57,1,68,116
+1362,Mumbai Indians,Sunrisers Hyderabad,Chinnaswamy,7,23,6,50,56
+1363,Delhi Capitals,Kolkata Knight Riders,Wankhede,5,46,0,38,109
+1364,Kolkata Knight Riders,Royal Challengers Bangalore,M. A. Chidambaram Stadium,7,20,2,22,58
+1365,Chennai Super Kings,Kolkata Knight Riders,Narendra Modi Stadium,10,37,8,46,115
+1366,Kolkata Knight Riders,Chennai Super Kings,Chinnaswamy,5,26,1,12,93
+1367,Sunrisers Hyderabad,Delhi Capitals,Eden Gardens,14,98,8,69,137
+1368,Punjab Kings,Sunrisers Hyderabad,Eden Gardens,7,48,3,28,126
+1369,Kolkata Knight Riders,Punjab Kings,M. A. Chidambaram Stadium,17,61,0,44,132
+1370,Sunrisers Hyderabad,Punjab Kings,Wankhede,13,115,7,19,158
+1371,Rajasthan Royals,Delhi Capitals,M. A. Chidambaram Stadium,8,63,7,15,113
+1372,Punjab Kings,Rajasthan Royals,Wankhede,16,155,2,25,210
+1373,Mumbai Indians,Royal Challengers Bangalore,Arun Jaitley Stadium,7,39,0,37,83
+1374,Rajasthan Royals,Chennai Super Kings,Wankhede,12,61,6,36,111
+1375,Chennai Super Kings,Mumbai Indians,Eden Gardens,14,27,3,52,78
+1376,Sunrisers Hyderabad,Chennai Super Kings,Wankhede,12,44,4,57,106
+1377,Delhi Capitals,Royal Challengers Bangalore,Chinnaswamy,8,27,5,35,78
+1378,Delhi Capitals,Punjab Kings,M. A. Chidambaram Stadium,12,89,1,31,147
+1379,Mumbai Indians,Punjab Kings,Chinnaswamy,8,70,4,10,143
+1380,Chennai Super Kings,Rajasthan Royals,Wankhede,9,63,6,28,126
+1381,Rajasthan Royals,Royal Challengers Bangalore,Wankhede,7,61,3,66,93
+1382,Kolkata Knight Riders,Chennai Super Kings,Arun Jaitley Stadium,11,33,3,41,111
+1383,Punjab Kings,Kolkata Knight Riders,Narendra Modi Stadium,19,120,8,16,182
+1384,Delhi Capitals,Royal Challengers Bangalore,Narendra Modi Stadium,15,112,10,50,157
+1385,Mumbai Indians,Chennai Super Kings,Eden Gardens,10,71,7,28,145
+1386,Sunrisers Hyderabad,Kolkata Knight Riders,Narendra Modi Stadium,11,100,10,33,144
+1387,Kolkata Knight Riders,Mumbai Indians,Narendra Modi Stadium,16,113,10,45,187
+1388,Mumbai Indians,Royal Challengers Bangalore,Narendra Modi Stadium,7,67,1,10,143
+1389,Kolkata Knight Riders,Rajasthan Royals,Wankhede,19,31,0,40,66
+1390,Sunrisers Hyderabad,Rajasthan Royals,Chinnaswamy,11,47,3,25,124
+1391,Royal Challengers Bangalore,Sunrisers Hyderabad,Wankhede,20,134,4,18,165
+1392,Kolkata Knight Riders,Delhi Capitals,Narendra Modi Stadium,14,103,3,39,166
+1393,Rajasthan Royals,Sunrisers Hyderabad,Wankhede,13,72,4,64,127
+1394,Punjab Kings,Royal Challengers Bangalore,Chinnaswamy,8,63,5,23,120
+1395,Kolkata Knight Riders,Delhi Capitals,Narendra Modi Stadium,7,49,6,63,100
+1396,Royal Challengers Bangalore,Rajasthan Royals,Eden Gardens,15,147,5,68,227
+1397,Sunrisers Hyderabad,Delhi Capitals,Arun Jaitley Stadium,20,82,1,20,142
+1398,Kolkata Knight Riders,Punjab Kings,Eden Gardens,17,125,5,23,192
+1399,Punjab Kings,Mumbai Indians,Wankhede,6,20,2,24,85
+1400,Royal Challengers Bangalore,Kolkata Knight Riders,M. A. Chidambaram Stadium,18,151,7,16,181
+1401,Kolkata Knight Riders,Sunrisers Hyderabad,Narendra Modi Stadium,6,41,4,25,78
+1402,Royal Challengers Bangalore,Punjab Kings,Eden Gardens,5,32,4,36,96
+1403,Delhi Capitals,Royal Challengers Bangalore,M. A. Chidambaram Stadium,15,110,5,19,143
+1404,Rajasthan Royals,Sunrisers Hyderabad,M. A. Chidambaram Stadium,16,26,1,22,80
+1405,Delhi Capitals,Kolkata Knight Riders,Narendra Modi Stadium,12,110,1,62,146
+1406,Sunrisers Hyderabad,Delhi Capitals,Arun Jaitley Stadium,11,34,5,52,100
+1407,Sunrisers Hyderabad,Mumbai Indians,Arun Jaitley Stadium,18,172,9,47,213
+1408,Sunrisers Hyderabad,Punjab Kings,Arun Jaitley Stadium,11,22,9,44,80
+1409,Kolkata Knight Riders,Sunrisers Hyderabad,Narendra Modi Stadium,17,43,9,39,104
+1410,Mumbai Indians,Sunrisers Hyderabad,Wankhede,12,82,6,37,112
+1411,Chennai Super Kings,Rajasthan Royals,Eden Gardens,13,100,8,61,174
+1412,Punjab Kings,Chennai Super Kings,Chinnaswamy,13,120,5,63,162
+1413,Rajasthan Royals,Kolkata Knight Riders,Chinnaswamy,17,134,5,64,201
+1414,Kolkata Knight Riders,Royal Challengers Bangalore,M. A. Chidambaram Stadium,10,91,9,40,160
+1415,Kolkata Knight Riders,Royal Challengers Bangalore,Chinnaswamy,13,112,6,38,191
+1416,Chennai Super Kings,Delhi Capitals,M. A. Chidambaram Stadium,11,24,9,17,58
+1417,Kolkata Knight Riders,Punjab Kings,Wankhede,16,85,5,25,124
+1418,Rajasthan Royals,Royal Challengers Bangalore,Narendra Modi Stadium,10,36,1,44,80
+1419,Chennai Super Kings,Delhi Capitals,Arun Jaitley Stadium,18,117,0,26,167
+1420,Sunrisers Hyderabad,Delhi Capitals,Arun Jaitley Stadium,19,41,1,33,84
+1421,Royal Challengers Bangalore,Chennai Super Kings,Wankhede,13,119,1,46,189
+1422,Delhi Capitals,Chennai Super Kings,Eden Gardens,15,31,1,31,70
+1423,Sunrisers Hyderabad,Mumbai Indians,Chinnaswamy,18,68,0,66,117
+1424,Chennai Super Kings,Royal Challengers Bangalore,Wankhede,5,50,2,56,104
+1425,Kolkata Knight Riders,Delhi Capitals,M. A. Chidambaram Stadium,7,51,5,39,130
+1426,Sunrisers Hyderabad,Chennai Super Kings,Narendra Modi Stadium,9,39,3,46,78
+1427,Sunrisers Hyderabad,Delhi Capitals,M. A. Chidambaram Stadium,7,70,1,39,139
+1428,Delhi Capitals,Punjab Kings,Chinnaswamy,13,68,9,65,123
+1429,Mumbai Indians,Royal Challengers Bangalore,Narendra Modi Stadium,10,96,4,58,128
+1430,Sunrisers Hyderabad,Punjab Kings,Wankhede,17,102,7,53,178
+1431,Royal Challengers Bangalore,Chennai Super Kings,Eden Gardens,16,57,2,57,135
+1432,Punjab Kings,Rajasthan Royals,Eden Gardens,19,175,9,34,218
+1433,Delhi Capitals,Royal Challengers Bangalore,Eden Gardens,15,106,2,26,169
+1434,Sunrisers Hyderabad,Delhi Capitals,Wankhede,17,40,7,66,97
+1435,Rajasthan Royals,Chennai Super Kings,Wankhede,20,70,1,26,138
+1436,Royal Challengers Bangalore,Rajasthan Royals,M. A. Chidambaram Stadium,17,77,7,52,107
+1437,Royal Challengers Bangalore,Kolkata Knight Riders,Arun Jaitley Stadium,8,80,2,18,110
+1438,Rajasthan Royals,Kolkata Knight Riders,Chinnaswamy,19,21,3,19,63
+1439,Rajasthan Royals,Kolkata Knight Riders,Narendra Modi Stadium,20,43,7,67,102
+1440,Delhi Capitals,Mumbai Indians,Eden Gardens,12,85,10,12,133
+1441,Sunrisers Hyderabad,Punjab Kings,Eden Gardens,9,88,7,64,140
+1442,Delhi Capitals,Sunrisers Hyderabad,Chinnaswamy,18,90,0,40,168
+1443,Royal Challengers Bangalore,Kolkata Knight Riders,Wankhede,11,66,2,50,120
+1444,Sunrisers Hyderabad,Punjab Kings,Narendra Modi Stadium,17,165,7,55,226
+1445,Delhi Capitals,Chennai Super Kings,Eden Gardens,14,25,5,46,80
+1446,Royal Challengers Bangalore,Mumbai Indians,Chinnaswamy,15,25,6,68,62
+1447,Kolkata Knight Riders,Mumbai Indians,Arun Jaitley Stadium,20,127,1,67,202
+1448,Chennai Super Kings,Royal Challengers Bangalore,Narendra Modi Stadium,19,186,6,47,261
+1449,Punjab Kings,Mumbai Indians,Eden Gardens,19,91,3,27,146
+1450,Royal Challengers Bangalore,Mumbai Indians,Wankhede,12,65,6,52,118
+1451,Delhi Capitals,Sunrisers Hyderabad,Eden Gardens,8,25,6,22,77
+1452,Royal Challengers Bangalore,Mumbai Indians,Chinnaswamy,14,90,8,14,132
+1453,Royal Challengers Bangalore,Punjab Kings,M. A. Chidambaram Stadium,14,25,10,53,65
+1454,Royal Challengers Bangalore,Sunrisers Hyderabad,M. A. Chidambaram Stadium,16,79,0,25,135
+1455,Mumbai Indians,Royal Challengers Bangalore,Arun Jaitley Stadium,20,45,0,27,101
+1456,Chennai Super Kings,Rajasthan Royals,Wankhede,18,31,0,56,78
+1457,Delhi Capitals,Kolkata Knight Riders,Eden Gardens,14,34,5,35,87
+1458,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,14,137,6,40,169
+1459,Delhi Capitals,Chennai Super Kings,Chinnaswamy,11,105,2,55,157
+1460,Delhi Capitals,Royal Challengers Bangalore,Chinnaswamy,18,95,9,18,155
+1461,Royal Challengers Bangalore,Kolkata Knight Riders,Eden Gardens,20,113,6,21,187
+1462,Sunrisers Hyderabad,Delhi Capitals,Eden Gardens,6,27,2,23,83
+1463,Delhi Capitals,Rajasthan Royals,Eden Gardens,17,163,1,48,212
+1464,Sunrisers Hyderabad,Punjab Kings,Wankhede,14,54,3,53,126
+1465,Punjab Kings,Kolkata Knight Riders,Narendra Modi Stadium,19,40,9,58,116
+1466,Delhi Capitals,Mumbai Indians,Eden Gardens,9,28,0,22,91
+1467,Rajasthan Royals,Mumbai Indians,Chinnaswamy,18,34,0,58,78
+1468,Mumbai Indians,Delhi Capitals,Narendra Modi Stadium,11,99,5,49,133
+1469,Mumbai Indians,Punjab Kings,Wankhede,5,36,1,23,71
+1470,Chennai Super Kings,Royal Challengers Bangalore,Narendra Modi Stadium,16,63,3,39,143
+1471,Delhi Capitals,Kolkata Knight Riders,Wankhede,8,41,3,13,110
+1472,Chennai Super Kings,Kolkata Knight Riders,Arun Jaitley Stadium,9,26,1,28,100
+1473,Kolkata Knight Riders,Royal Challengers Bangalore,Narendra Modi Stadium,9,44,1,66,80
+1474,Chennai Super Kings,Mumbai Indians,Arun Jaitley Stadium,10,80,10,18,131
+1475,Royal Challengers Bangalore,Delhi Capitals,Eden Gardens,12,61,0,17,91
+1476,Punjab Kings,Delhi Capitals,Wankhede,16,64,1,54,98
+1477,Punjab Kings,Kolkata Knight Riders,Narendra Modi Stadium,17,121,8,33,200
+1478,Royal Challengers Bangalore,Rajasthan Royals,Narendra Modi Stadium,12,36,9,15,103
+1479,Mumbai Indians,Sunrisers Hyderabad,M. A. Chidambaram Stadium,19,107,4,48,150
+1480,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,19,180,8,20,219
+1481,Rajasthan Royals,Kolkata Knight Riders,M. A. Chidambaram Stadium,8,30,2,17,94
+1482,Sunrisers Hyderabad,Rajasthan Royals,M. A. Chidambaram Stadium,9,49,0,60,101
+1483,Rajasthan Royals,Kolkata Knight Riders,M. A. Chidambaram Stadium,17,61,8,36,101
+1484,Royal Challengers Bangalore,Chennai Super Kings,M. A. Chidambaram Stadium,10,21,5,47,58
+1485,Delhi Capitals,Rajasthan Royals,Narendra Modi Stadium,16,105,4,58,162
+1486,Delhi Capitals,Sunrisers Hyderabad,Arun Jaitley Stadium,13,123,4,59,180
+1487,Sunrisers Hyderabad,Chennai Super Kings,Wankhede,13,65,1,57,118
+1488,Rajasthan Royals,Chennai Super Kings,Wankhede,9,68,7,25,125
+1489,Royal Challengers Bangalore,Sunrisers Hyderabad,Chinnaswamy,5,20,4,23,73
+1490,Rajasthan Royals,Punjab Kings,Wankhede,15,33,4,32,79
+1491,Sunrisers Hyderabad,Kolkata Knight Riders,Eden Gardens,17,71,7,12,118
+1492,Mumbai Indians,Delhi Capitals,M. A. Chidambaram Stadium,11,57,4,12,106
+1493,Punjab Kings,Royal Challengers Bangalore,Arun Jaitley Stadium,9,51,9,58,113
+1494,Chennai Super Kings,Punjab Kings,Wankhede,13,40,5,12,99
+1495,Kolkata Knight Riders,Royal Challengers Bangalore,Wankhede,17,102,10,30,174
+1496,Rajasthan Royals,Kolkata Knight Riders,Narendra Modi Stadium,10,93,2,28,137
+1497,Delhi Capitals,Mumbai Indians,Wankhede,9,27,3,19,103
+1498,Punjab Kings,Mumbai Indians,Wankhede,12,98,3,37,148
+1499,Punjab Kings,Delhi Capitals,Wankhede,9,40,8,65,120
+1500,Kolkata Knight Riders,Delhi Capitals,Wankhede,14,97,2,25,159
